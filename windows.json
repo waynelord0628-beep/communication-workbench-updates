@@ -1,8 +1,8 @@
 {
   "platform": "windows",
-  "version": "1.0.2",
-  "revision": 2,
+  "version": "1.0.3",
+  "revision": 1,
   "download_url": "https://drive.google.com/file/d/1lgGPuFMCJztu1GC3FVa6cBnVghb9gA8-/view",
-  "notes": "修正 LINE 登入相容性，新增版本更新提示。請下載完整 ZIP 並解壓縮。",
-  "sha256": "521202bfb400c9e4bd4ddd2105b5bda75ee7fdee3a35b647c03b070d6985b09d"
+  "notes": "新增 LINE 社群與子群名單、表格展開及預讀進度。升級前請備份 data。TG 改用本機設定，首次使用請參閱包內說明。",
+  "sha256": "680fcfd81f83bdc7fd694870a7a37f076a2e8a4a6b46f5f12e64fa453799626a"
 }
