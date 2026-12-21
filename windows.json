@@ -1,8 +1,8 @@
 {
   "platform": "windows",
   "version": "1.0.3",
-  "revision": 1,
+  "revision": 2,
   "download_url": "https://drive.google.com/file/d/1lgGPuFMCJztu1GC3FVa6cBnVghb9gA8-/view",
-  "notes": "新增 LINE 社群與子群名單、表格展開及預讀進度。升級前請備份 data。TG 改用本機設定，首次使用請參閱包內說明。",
-  "sha256": "680fcfd81f83bdc7fd694870a7a37f076a2e8a4a6b46f5f12e64fa453799626a"
+  "notes": "修訂 2 恢復 TG 直接掃碼登入，無須另行設定 API。保留 LINE 社群與子群查詢。升級前請備份 data，下載後完整解壓縮。",
+  "sha256": "82650c4b5521b692f6c98c0fc76c7499b723a8a1a6a421c90f7e53c61e20c9aa"
 }
